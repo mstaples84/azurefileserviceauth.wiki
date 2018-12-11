@@ -20,3 +20,5 @@ Live:
 `var repo = new HttpClientRepo();`
 
 You're done, It should now create an empty, 0 Byte file on Azure.
+
+For more details see my blog: [http://staplessoftware.com/authorizing-azure-file-service-create-file-example](http://staplessoftware.com/authorizing-azure-file-service-create-file-example)
